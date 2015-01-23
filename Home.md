@@ -1,7 +1,18 @@
 ##Welcome to the BLKBX Research Wiki.#
 
-**The purpose of this wiki is... \[under construction\]**
+The purpose of this wiki is... \[under construction\]  
+![](https://github.com/blkbxcg/doc/blob/master/images/whitelist/placeholder.gif)
 
-More text here.
+###Contents#
 
-To see a full-page index of the wiki, click "Index" in the right-hand sidebar or click [[here|Index]].
+* [[Wiki Home|Home]]
+* [[Getting Started|Getting Started]]
+* [[Wiki Help|Under Construction]]
+* Emerging Technologies
+* Programming Tools
+* Tech Trends
+* Design Inspiration
+* Design Help Resources
+* Under Construction
+* Under Construction
+* Under Construction
