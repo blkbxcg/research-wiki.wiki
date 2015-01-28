@@ -1,11 +1,13 @@
-##Welcome to the BLKBX Research Wiki.#
+#**Wiki Home**#
+
+##Welcome to the BLKBX Research Wiki#
 
 The purpose of this wiki is... \[under construction\]  
-![](https://github.com/blkbxcg/doc/blob/master/images/whitelist/placeholder.gif)
+![](https://github.com/blkbxcg/research-wiki/blob/master/uploads/placeholder.gif)
 
 ###Contents#
 
-* [[Wiki Home|Home]]
+* [Wiki Home](https://github.com/blkbxcg/research-wiki/wiki)
 * [[Getting Started|Getting Started]]
 * [[Wiki Help|Under Construction]]
 * Emerging Technologies
